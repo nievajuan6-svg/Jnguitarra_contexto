@@ -1,0 +1,67 @@
+- [Explicar todo a Juan](feedback-explicar-todo-a-juan.md) — siempre cómo se hace y qué se puede hacer; aprende de a poco
+- [Proyecto METRICAS](proyecto-07-metricas.md) — REINICIADO 13/11/2026: la prueba con Meta se descarta y se rehace de cero; línea de base desde esa fecha
+- [Flujo de videos con el Editor IA](flujo-editor-ia-proyecto.md) — Claude arma el proyecto del editor (plantillas editables); Juan ajusta, exporta PNG y va a DaVinci; reels verticales
+- [Sin PNG hasta exportar](feedback-sin-png-hasta-exportar.md) — componentes = JSON editable, subtítulos solo en ST1, PNG solo al Exportar; un solo botón por función; flujo en docs/FLUJO_VIDEO_NUEVO.md
+- [Biblioteca, motor y fuentes](proyecto-biblioteca-motor-fuentes.md) — todo va a la biblioteca (canon nuevo); armonía y folklore primero; libro propio es fuente; idea para sesión fresca en TECNOLOGIA/APPS/ideas
+- [Probar de punta a punta](feedback-probar-de-punta-a-punta.md) — EDITOR_IA: todas las baterías + play/pausa/Stop/modo Acordes antes de entregar
+- [Mudanza 2026-11-08](mudanza-2026-11-08.md) — empresa por áreas (MOTOR centro, MARKETING/EDITOR_IA, TECNOLOGIA…); pendientes en DIRECCION/MUDANZA_2026-11-08.md
+- [Cerebro de la empresa](cerebro-de-la-empresa.md) — PROYECTOS.md + ESTADO + bitácora + reglas por área; ritual al empezar/cerrar
+- [Prototipos editables](feedback-prototipos-editables.md) — todo prototipo HTML lleva botón EDITAR; su copia -juan manda; reglas en docs/prototipos/
+- [Leer fuentes antes de un guion](feedback-leer-fuentes-antes-de-guion.md) — lo ya grabado + libro de Juan + Herrera + LEMPA; decir qué se leyó; verificar el mástil por cálculo
+- [Oferta B de la membresía](proyecto-oferta-membresia-b.md) — 3 accesos (mensual/3m/1a), sin Ruta única ni prueba; qué falta probar (09/11/2026)
+- [Cómo trabaja Juan en la web](feedback-como-trabaja-juan.md) — sus textos mandan, distinguir probado/no probado, él cierra commit/push/migraciones
+- [Notas de aprendizaje de las sesiones](proyecto-notas-aprendizaje-sesiones.md) — MOTOR/canon/NOTAS_DE_APRENDIZAJE_DE_SESIONES.md; Juan confirma en Obsidian (autohackeo)
+- [El árbol es cómo trabaja Claude](feedback-arbol-como-forma-de-trabajo.md) — ante una temática, partir del árbol de fichas (se apoya en, 4 pilares, huecos), no buscar suelto; no es solo visor
+- [REGLA DE ORO: hacer solo lo pedido](feedback-hacer-solo-lo-pedido.md) — exactamente lo que Juan pide; si conviene sumar o sacar, avisar y preguntar antes (13/11/2026)
+- [Plan de 90 días de la membresía](proyecto-plan-90-dias-membresia.md) — manda el contenido semanal; el libro se vende aparte; CTA MAGIA con Sí/No; Instagram+Facebook siempre juntos (16/11/2026)
+- [Foco único: primera venta](proyecto-foco-primera-venta.md) — todo en pausa hasta vender algo; hosting Hobby no comercial; Meta de cero (13/11/2026)
+- [TRABAJO, reels y libro](feedback-trabajo-reels-libro.md) — 2-3 reels por video largo (no 10), vivo a YouTube solo si es gratis, Gemini histórico, el libro se guarda en todos lados (16/11/2026)
+- [EDITOR_IA es la app madre](proyecto-editor-ia-app-madre.md) — ciclo Guion→…→Métricas→Guion, un solo calendario, Métricas MVP; Luisina/GA/mudar METRICAS pendientes (16/11/2026)
+- [TABLATURA, editor de tablatura](proyecto-tablatura-editor.md) — APPS/TABLATURA: estética de sus apps, todo en español, PNG transparente; faltan cifrado, ritmo arriba, ancho de compases (18/11/2026)
+- [Cambios para la web: solo Claude](feedback-cambios-web-solo-claude.md) — anotar cada cambio de app en APPS/CAMBIOS_PARA_LA_WEB.md; sin ficha para Juan (18/11/2026)
+- [Video de venta del libro](proyecto-video-libro.md) — TERMINADO 19/11: 5 historias exportadas; próxima tirada 4-5 ganchos + «ESCRIBÍ LIBRO»; LUT de prueba
+- [Simple y fiel a referencias](feedback-simple-y-fiel-a-referencias.md) — lo justo y necesario, sin opciones por las dudas; medir la referencia de Juan antes de inventar; probar con teclado real (18/11/2026)
+- [Estética sobria tipo Berklee](feedback-estetica-sobria-berklee.md) — Remotion/subtítulos: sobrio, animaciones lentas y profesionales, academia de música (18/11/2026)
+- [Subtítulos y animaciones Remotion](feedback-subtitulos-remotion.md) — 1-2 palabras, sin movimiento ni solapes, sin naranja, frase grande al centro; tabla antes de cambiar (19/11/2026)
+- [Verificar en el Studio real](feedback-verificar-en-el-studio-real.md) — reproducir lo «roto» en Remotion con Chrome; ids SVG únicos; arreglar solo lo pedido (19/11/2026)
+- [Zonas seguras de historias](feedback-zonas-seguras-historias.md) — 250 px arriba / 380 abajo libres; stickers a mano sobre los subtítulos (19/11/2026)
+- [No tocar su texto; pantallas reales](feedback-no-tocar-su-texto-y-pantallas-reales.md) — subtítulos: solo tiempos con Whisper; creerle a Juan; capturas reales en vez de dibujos (19/11/2026)
+- [Sin zoom suave automático](feedback-sin-zoom-suave-automatico.md) — reels sin zoom en los clips; Juan lo hace a mano en DaVinci (20/11/2026)
+- [Stories que venden (marketing)](proyecto-stories-que-venden-diciembre.md) — Juan lo lee primero; próxima tanda de videos: sugerir migrar de a poco; no va en memory.md (20/11/2026)
+- [Triadfall: armar acordes](proyecto-triadfall-armar-acordes.md) — Fácil solo Acordes; muestra de selección con notas sueltas, grados T·3·5 en línea, solo tríadas (21/11/2026)
+- [Sin CPU de Vercel en los juegos](feedback-sin-cpu-de-vercel-en-juegos.md) — guardado del juego: navegador→Supabase directo (RLS); métricas: navegador→Google; nunca acciones/API de Vercel (21/11/2026)
+
+- [Sin prioridades ni fechas](feedback-sin-prioridades-ni-fechas.md) — memory.md/TABLERO sin ALTA/MEDIA/BAJA ni fechas; borrar hecho y viejo, unificar, novedades cortas (22/11/2026)
+- [Idea: estudio de ritmos con el Triton](idea-estudio-ritmos-triton.md) — música mejor para las apps con sonidos del Korg Triton Extreme; solo idea (22/11/2026)
+- [No reemplazar bloques por índice](feedback-no-reemplazar-bloques-por-indice.md) — borré ~450 líneas de seleccion.js por un reemplazo entre marcadores lejanos; usar reemplazos exactos y arrancar el juego (22/11/2026)
+- [Machete Modal rehecho](proyecto-machete-modal-editor.md) — 3 modos (Canciones/Progresiones/Editor), sin publicar; falta que Juan lo pruebe (22/11/2026)
+- [Lector de partituras, Folcloreishon](proyecto-lector-folcloreishon.md) — reglas de Juan: tonalidad 100 %, % = acorde, birritmia, paréntesis, estilo + 1 variante, solo «aprobada» (23/11/2026)
+- [No editar JSON con el revisor abierto](feedback-no-editar-json-con-revisor-abierto.md) — el autoguardado pisa; probar en copia con otro puerto; no sumar botones no pedidos (23/11/2026)
+- [Tablas: del motor, no a mano](feedback-tablas-del-motor.md) — revisar si el motor tiene la tabla; si no, crearla ahí (borrador) y generar el módulo de la herramienta; estilos = género madre → estilo → variante (23/11/2026)
+- [UN SOLO MOTOR](feedback-un-solo-motor.md) — nada de submotores ni reglas musicales en herramientas; lo que falta va al motor madre; norma en MOTOR/NORMA_DEL_MOTOR.md (23/11/2026)
+- [Choque: manda Juan; siempre se suma](feedback-choque-manda-juan-siempre-se-suma.md) — lo que choca va lo que dice Juan; ficha Y ecuación, nunca una o la otra; REVISIÓN no «superchequeo» (23/11/2026)
+- [Devolución de transcripciones](feedback-devolucion-de-transcripciones.md) — por cada clase transcripta: ideas de reels (frases de Juan), YouTube, curso y fichas del motor en un solo documento (24/11/2026)
+- [Tercera, tríada y disminuido](feedback-teoria-tercera-triada-disminuido.md) — la tercera da mayor/menor; disminuido = menor con 5ª disminuida; tríada = T35, no una forma (24/11/2026)
+- [Paddle: cómo arrancar](proyecto-paddle-arranque.md) — qué leer y qué decirle a Juan cuando dice «vamos a trabajar en Paddle» (26/11/2026)
+- [Okazaki → motor](proyecto-okazaki-motor.md) — libro de 167 págs. categorizado, datos en MOTOR/datos/importados/okazaki, visor modo Libro; pendientes de Juan (28/11/2026)
+- [Notación de Ted Greene](feedback-notacion-ted-greene.md) — X = nota posible (no muteada); círculo sin pintar = melodía posible; verificar solo los puntos llenos (28/11/2026)
+- [Sin ^ ni - en acordes](feedback-sin-circunflejo-ni-guion-en-acordes.md) — escribir/mostrar Bbmaj7(9), Em7; nunca la notación iReal; quitarla del motor entero está pendiente de su OK (28/11/2026)
+- [Lo que Juan lee va en el visor](feedback-lo-que-juan-lee-va-en-el-visor.md) — sin .md sueltos para él; fichas con texto textual de la fuente dentro de la app; libro grande interactivo (28/11/2026)
+- [Sonidos de percusión de Guitar Rig](reference-sonidos-percusion-guitar-rig.md) — 20 wav de metrónomo/percusión en Program Files; usables en apps de ritmo (28/11/2026)
+- [Respetar la rejilla del libro](feedback-respetar-rejilla-del-libro.md) — mismos renglones y casilleros que el libro, diagramas vacíos como el original (29/11/2026)
+- [Oferta de diciembre: libro + 3 meses](proyecto-oferta-diciembre-libro-membresia-3m.md) — meta 5 ventas, palabras JANGADERO/LIBRO/MEMBRESIA, ruta REPERTORIO, tibios en el panel (01/12/2026)
+- [Login resuelto, el panel lo sigue mostrando](feedback-login-resuelto-panel-lo-sigue-mostrando.md) — ignorar «error de clave» y clics auth/confirm del export; ya está arreglado (01/12/2026)
+- [Script de Google Analytics](reference-ga4-script-descargar.md) — ga4_descargar.py en METRICAS ya conectado y probado; datos en datos/ga4 (01/12/2026)
+- [Hablarle simple a Juan](feedback-hablarle-simple-a-juan.md) — sin jerga; lo del chat no es regla hasta que confirme; los cierres hablados de reels se quedan (30/11/2026)
+- [Ganchos curiosos, no dolor](feedback-ganchos-curiosos-no-dolor.md) — «Hoy te muestro», «¿Sabías que?»; dolor solo en pocos reels; tabla en AVATAR.md (30/11/2026)
+- [Edición en CRUDOS, EXPORT solo DaVinci](feedback-edicion-en-crudos-export-solo-davinci.md) — subtítulos y paquetes junto al .fcpxml; nunca tocar EXPORT (30/11/2026)
+- [Reglas de subtítulos: acordes y palabras](feedback-reglas-subtitulos-acordes-y-palabras.md) — acorde entero en un subtítulo; no partir frases; no comer pronombres/preposiciones (30/11/2026)
+- [Ted Greene: lo aprendido de las correcciones](feedback-ted-greene-aprendido-de-correcciones.md) — leer antes de detectar la hoja 25+: casillero 5 falso, reentrenar con 9 páginas, círculos sin detectar (01/12/2026)
+- [Mapa v2: caso de éxito personal](proyecto-mapa-v2-caso-de-exito.md) — MAPA_V2/USO.log mide si le sirve a Juan; solo Claude lo lee; si no sirve, otro sistema (02/12/2026)
+- [Guiones = plantilla simple](feedback-guiones-son-estructuras.md) — bloque·tiempo·puntos cortos; sin planos, pantalla, acordes ni palabras para copiar (08/12/2026)
+- [Cobro de la web aprobado](proyecto-cobro-web-aprobado.md) — ya cobró con la cohorte; no es pendiente ni bloqueo; faltan solo testimonios y fotos (04/12/2026)
+- [Clientes y círculo de valor](proyecto-clientes-circulo-de-valor.md) — cliente = quien pagó (libro/ruta suelta no son gratis); anillos de MAPA_V2; cohorte fuera; panel por tipo de cliente (09/12/2026)
+- [Sin principio ni fin](feedback-sin-principio-ni-fin.md) — el alumno nunca ve 90 días, etapas ni «terminaste»; anillos y 90 días son solo de Juan; panel gratis vs miembro (09/12/2026)
+- [Tutoriales y Canciones](proyecto-tutoriales-comunidad.md) — playlists de comunidad, 8 temas, Contenido web unificado; construido 09/12 sin push, retomar en plan §17
+- [YouTube: batería completa](proyecto-flujo-youtube-completo.md) — leer FLUJO_YOUTUBE_COMPLETO.md antes de un video; a DaVinci solo animaciones; reels con métricas (10/12/2026)
+- [Un gráfico, un canal](feedback-un-grafico-un-canal.md) — editor de Videos: cada gráfico en su canal, dos vistas, todo con el mouse, animaciones en DaVinci (12/12/2026)

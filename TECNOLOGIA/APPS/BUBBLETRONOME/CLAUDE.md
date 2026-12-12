@@ -1,0 +1,67 @@
+# BUBBLETRONOME/ — «bubbletronome», prototipo 4: cometas, células y un sol (13/10/2026)
+
+## Qué es
+Metrónomo hecho de **burbujas-célula** que flotan y chocan, con hasta **5 cometas** de luz (cada uno con su compás, color y sonido) que recorren un círculo de línea fina. Estética de terminal/Supabase (mono, líneas de 1 px) con un solo adorno vivo: todo es orgánico. Naranja = cometa 1; celeste `#06B6D4` = su polígono (el del Tonnetz de Quint); verde, rosa, violeta y amarillo = cometas 2 a 5.
+
+## Archivos (sin módulos ni dependencias; scripts con `defer`)
+| Archivo | Responsabilidad |
+|---|---|
+| `index.html` · `estilos.css` | Estructura fija (barra, madre, mezclador, transporte) y estilos (PC = células; celular = apilado). |
+| `metronomo.js` | Modelo de los 5 cometas, plantillas de sus burbujas, audio, scheduler y dibujo de los relojes. |
+| `sonidos.js` | Recetas de los 6 sonidos, con su pictograma y un parámetro `tono`. |
+| `universo.js` | Física: choques, arrastre, deriva, gravedad de los cometas, escala, luz del sol. |
+| `linea-tiempo.js` | El **sol**: el control de tempo de arriba. |
+| `mezclador.js` | Las fichitas de volumen, con ●/○ para silenciar. |
+| `marca.js` | El nombre «bubbletronome_» que se escribe solo. |
+| `reloj-worker.js` | El Worker del reloj, como archivo propio (con CSP no se admite un Worker desde Blob). |
+| `rendimiento.js` · `travieso.js` | Calidad adaptativa y el líquido de los editores. |
+| `app.json` · `web-referencia/page.tsx` · `pruebas/` | Qué viaja a la web, la página que lo envuelve (si discrepa, manda la web) y la prueba de humo. |
+| `metronomo_refe.webp` | Referencia visual de controles (app móvil). **No se publica.** |
+
+## La entrada (cómo arranca)
+La pantalla empieza con **solo la madre**: el número del tempo, sin ningún cometa dibujado, y **tres botoncitos adentro** (los del género «líquido» del botón secreto, pero un poco más grandes y que «respiran» para invitar): **volúmenes** (fichas), **tocar** (transporte) y **editor** (anillos). Cada uno hace **brotar su burbuja** desde la madre (tocarlo otra vez la guarda). Cuando se tocaron **los tres**, brotan de a uno **los 4 hijos** (los botones misteriosos de los cometas 2 a 5): empieza la fiesta. El cometa 1 aparece dibujado en la madre al abrir el editor (o al tocar Play). En celular no hay esta entrada: aparece todo apilado de una vez.
+
+## El sol (la línea de tiempo = velocidad del universo)
+De lado a lado arriba. El marcador es un **sol**: núcleo cálido, corona que parpadea apenas (fuego), rayos lentos y brasitas. Al tocarlo o arrastrarlo **crece** y arde más; por donde pasa deja un **sendero quemado** (marca oscura + brasa que se enfría en ~9 s). Ilumina suavemente ese sector de la pantalla (`body::before` con `--solx/--solf`) y **las burbujas reciben su luz** del lado que mira al sol (`--lx/--ly/--ls`, borde apenas iluminado; cae con la distancia). Todo tenue. Flechas = ±1 (Shift ±5). El tempo también acelera el universo (`bpm/100`^0,6).
+
+## Los cometas
+- **Cometa 1** (principal, marca el tiempo) y **4 más** que se encienden con los **botones misteriosos** (burbujitas con dos círculos, del color de cada cometa, a la izquierda). Cada cometa nuevo trae un ritmo que contrasta: **3/4 (verde), 5/4 (rosa), 6/8 (violeta), 9/8 (amarillo)** contra el 4/4, cada uno con sonido, altura (`tono`) y lugar del estéreo propios (pan −0,6 · +0,6 · −0,3 · +0,3 · 0).
+- Alineación con el 1: **mismo compás** (arranca así; el cometa reparte UN compás del 1 en sus pulsos) o **mismo pulso** (comparten bpm). Todos salen juntos del punto 1 y se reencuentran ahí; cada editor muestra la proporción («3:4») y cada cuántos compases coinciden («↻N»).
+- Acento de 4 niveles (fuerte, normal, suave, silencio) en cada pulso; por defecto en /8: 1 fuerte, grupos de 3 normales, el resto suave.
+- **Mezclador:** gral · c1 · sub · c2…c5 (cada una aparece al encender su cometa). El nombre de cada canal es un botón ●/○ que lo silencia (silenciar c1 también calla sus subdivisiones); el cometa silenciado se ve apagado.
+- El 1 tiene además **subdivisión** (♩ ♫ ♪³ ♬; en /8 ♪ ♬).
+
+## Las burbujas (PC)
+- **Células:** membrana que se deforma lento (±3 %), doble pared, citoplasma con puntitos; los orgánulos flotan y el núcleo late. Todo se apaga con «reducir movimiento».
+- **Editores en capas circulares** (de afuera hacia adentro): acentos (vesículas, en las posiciones de los pulsos) · compás (botones redondos con crestas = «mitocondrias») · subdivisión o alineación (vacuolas) · centro = **núcleo** = el sonido, un botón con pictograma (clic: siguiente; clic derecho o rueda: anterior). Detrás, un **polígono muy tenue** que pasa por los acentos, con el sector del cometa apenas iluminado.
+- **La madre** (reloj grande) lleva todos los cometas que no se separaron. **Arranca chica** (factor 0,78) y **crece apenas con cada cometa que entra** (+0,04 por cometa, hasta 0,94); cuando se separan todos **vuelve a su tamaño original** (0,78). Las demás burbujas se achican (la escala sale del área) para que siempre entren: hasta 17 a la vez.
+- **El líquido de los editores** (`travieso.js`): dentro de cada célula de edición todo flota como en un líquido. Cada vez que se cambia una función pasa un **chapoteo**: una ola de ~2 px que recorre los botones del núcleo hacia afuera (Web Animations con `composite:'add'`, se suma al flotar de siempre). El botón secreto es una gotita en un **bolsillo diminuto** (±3 px, sin invadir a los vecinos): recibe un empujón muy suave, se desliza espeso y vuelve despacio; además suelta una onda y se achata un poco. Medido: botón secreto ≤ 2,7 px, ola ≤ 2,2 px, núcleo ≤ 1,9 px, holgura con vecinos ≥ 8 px.
+- **Botón secreto en cada editor** (dos células, 28 px (apenas menos que los otros botones, 32–38 px) y más tenue (62 %), tenue y con área de clic ampliada, vaga sola): **separa** al cometa de la madre: su reloj propio (igual al principal: muestra su compás y su polígono) **brota pegado a la madre y se aleja**, con destello de la madre, rebote del editor y un «pop» de burbuja (sube al separar, baja al juntar). Otra vez y vuelve. Un doble clic accidental cuenta como uno (350 ms). Comprobado con clic real del mouse en los 5 cometas, sonando. Con todo separado la madre queda chica con solo el BPM.
+- **Física:** choques casi elásticos, arrastre con el mouse (agarra de cualquier parte salvo sliders; > 6 px = arrastre, menos = clic), la gravedad sale de las cabezas de los cometas (quieto, casi no se mueve). El reloj/madre **no rebota**: solo se ilumina con cada sonido; el resto «respira» muy sutil con cada sonido o toque.
+- **Vista simple en la PC (29/10/2026):** botón «simple/burbujas» a la derecha del + de la barra (solo en pantallas anchas; se recuerda en `localStorage`) que da el mismo diseño apilado del celular, en una columna de hasta 520 px. Ojo: la función que dibuja el botón se llama `pintarBotonModo` porque `pintarModo(c)` ya existe (dibuja la alineación de cada cometa).
+- **Cometas en celular y vista simple (29/10/2026):** fila de 5 burbujas (la del cometa 1 siempre encendida: solo muestra su editor; las de 2–5 encienden/apagan, y con el editor abierto, tocar apaga), caja del editor de **alto fijo** (214 px) con el nombre «cometa N» **afuera, arriba**, las 4 funciones siempre en el mismo orden (compás · subdivisión «sub» o alineación · acentos · sonido) y al pie, en 2–5, la proporción y un **apagador** redondo. Sin flechas ‹ › en el selector de sonido (el botón pasa al siguiente). El fader «sub» lleva el color de c1.
+- **Dibujo del reloj (29/10/2026):** sin triángulos iluminados, sin rayos del centro y sin estela; cada punto del polígono se enciende suave (sube de menos a más rápido al acercarse el cometa y se apaga) y la cabeza lleva un halo degradado (sin `shadowBlur`).
+- **Celular (< 820 px, o apaisado con puntero táctil y alto ≤ 600 px) — reordenado 29/10/2026:** apilado, sin física ni relojes separados. De arriba abajo: barra-sol · reloj (siempre visible, alto mínimo 190 px) · fila con los botones de los cometas 2–5 y Tocar/tap · editor (uno solo, en su fila, con scroll propio; si hay uno de cometa 2–5 abierto se esconde el del 1) · mezclador a todo el ancho. Antes los botones flotaban sobre el reloj, el editor era una hoja fija que los tapaba y el mezclador compartía fila con Tocar y lo sacaba de la pantalla al sumar cometas. Apaisado: reloj a la izquierda, el resto a la derecha. Medido en 360×640, 390×700, 412×780 y 844×390 con los 5 cometas: nada fuera de pantalla ni pisado.
+
+## Rendimiento (la fiesta de 13–17 burbujas)
+**Medido** (navegador de prueba que dibuja por software, como una PC modesta; escenario: los 5 cometas separados y sonando): **20,5 fps → 60 fps** (el tope de la pantalla), con **0 cuadros lentos** (antes: todos los cuadros pasaban de 33 ms). Qué costaba: apagando cosas por separado, **animar `border-radius`** (la membrana) → +22 fps y **las sombras difusas** → +15 fps (juntas obligaban a repintar cada cuadro todo el contenido de cada burbuja); el resto (canvas, capas del sol, `will-change`) casi nada. Qué se hizo:
+- **La membrana viva ahora es barata:** el fondo/borde/brillo interior de cada célula vive en `::before` (y la 2ª pared en `::after`) y se anima con `scale`/`rotate`, que la placa de video mueve **sin repintar** (se sigue deformando ±2 %). El resplandor del reloj y el latido del núcleo animan `opacity`/`scale`, no sombras.
+- **Cache en los relojes:** lo que no cambia (círculo, polígonos, marcas, números, subdivisiones) se dibuja **una vez** en un lienzo aparte y cada cuadro solo se copia (`drawImage`) y se suman sectores, destellos y cometas. El cache se rehace solo si cambia un compás, un acento, una subdivisión o el tamaño. Parado, los relojes se redibujan ~10 veces por segundo.
+- **Menos trabajo del navegador:** `universo.js` solo escribe en el DOM lo que cambió (ancho, transformación, opacidad), no lee el layout en cada cuadro (la escala sale de `info()`), y la luz del sol se calcula 1 de cada 3 cuadros y vive en un hijo propio (`.sol-luz`); el sol (`#sol`) es un elemento aparte, no variables en la raíz; la línea del tiempo dibuja a 30 fps; el mezclador solo escribe el brillo si cambió; la fuente del canvas se calcula una vez.
+- **Calidad adaptativa (`rendimiento.js`):** mide los fps y, si la máquina no llega (3 s seguidos < 38 fps, ignorando los primeros 6 s), baja sola a **1** (sin animaciones de membrana/orgánulos/guías, relojes a 30 fps, estela corta) y a **2** (también sin sombras, sin luz del sol sobre las burbujas, sin 2ª pared). Sube de nuevo tras 15 s ≥ 57 fps, y si tuvo que volver a bajar ya no sube. `body[data-calidad]` dice el nivel; **`?calidad=0|1|2` en la dirección lo fija** (para comparar o probar).
+- **Comprobado con la CPU frenada 4×** (la fiesta completa): calidad completa fija 13 fps · reducida 19 fps · mínima 38 fps; en automática arranca a 18 fps, baja sola al nivel 2 y queda en 38 fps. Sin freno se queda en calidad completa a 60 fps (no baja por un tropezón al cargar).
+- Para publicar en internet: son archivos chicos (~120 KB sin comprimir en total) y sin dependencias; lo que más pesará será el servidor (activar compresión/caché de archivos estáticos).
+
+## Tiempo y audio
+Reloj del audio + scheduler con anticipación (idea de `BOMBO/bombo.js`), despertado por un **Worker** (no se frena en segundo plano; `body[data-reloj]` dice `worker` o `intervalo`). El dibujo sale de los golpes ya agendados. El cometa 1 ancla a los demás en cada inicio de su compás. `body[data-golpes]` (diagnóstico) cuenta los golpes sonados por cometa. Salida: sonidos de cada cometa (cada uno por su lado) → volumen general → compresor suave.
+
+## Qué se comprobó (navegador sin interfaz) y qué no
+- **Comprobado:** sin errores de consola; arranque con 8 burbujas, 12 con los 5 cometas y **17 con todos separados**, en 1920×1000, 1440×800, 1280×720 y 1100×650 sin superposición ni salirse; los 5 cometas suenan (golpes en 4 s: 7, 5, 8, 10, 15); relojes separados dibujan; el mezclador (7 fichas) entra en su círculo; el sol responde (luz de la página y de las burbujas cambian al arrastrar); celular sin scroll en 360×560, 390×660 y 412×760, con hojas de a una.
+- **No verificado:** cómo suena (a oído), el «feeling» de la física con mouse real, el rendimiento en una PC lenta con 17 burbujas, y la pestaña realmente en segundo plano / celular bloqueado.
+- Deuda: en celular no hay relojes separados ni burbujas que se choquen; subdivisión solo en el cometa 1.
+
+## Dónde vive y qué se publica
+Beta, listo para la web y todavía **sin publicar**: irá a `/herramientas/bubbletronome` (con sesión, iframe) con `node publicar-en-web.mjs BUBBLETRONOME` (vista previa) y después `--aplicar --verificar`, **solo cuando Juan lo decide**. Los archivos que viajan los lista `app.json`. Antes estaba en ideas, con otro nombre (ver `docs/RENOMBRES.md`). Pendiente: reemplazar los colores copiados por `_comun/base-web/tokens.css`.
+
+## Qué NO tocar / cómo probar
+No hay nada compartido (Quint solo se leyó para copiar colores). Probar: servir con `INICIAR_APPS.bat` (`http://localhost:4200/BUBBLETRONOME/index.html`; el Worker pide servidor) y Tocar; prueba de humo: `node ~/.claude/skills/browser-automation/browser.mjs http://localhost:4200/BUBBLETRONOME/index.html --script pruebas/humo.mjs`; arrastrar el sol y las burbujas; encender los cometas con los botones de la izquierda; separar uno con el botón tenue de su editor. Atajos: espacio, ↑↓ (Shift = ±5), ←→ cambia el compás del cometa 1.
