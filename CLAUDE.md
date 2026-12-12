@@ -3,7 +3,7 @@ estado: vigente · actualizado: 2026-11-22
 
 Escuela de guitarra de Juan Nieva (jnguitarra.com). Idioma: **español, voseo**.
 Juan es profe, no programador: explicarle simple y en orden. Tono directo, técnico, cero adulación.
-**Foco:** vender «ALGO» (primera venta); lo demás en pausa. Pendientes: `memory.md` (la única lista; leerla solo si Juan pregunta «¿qué quedó?» o al cerrar).
+**Foco:** vender «ALGO»; ya hay 2 membresías vendidas (12/12/2026); lo demás en pausa. Pendientes: `memory.md` (la única lista; leerla solo si Juan pregunta «¿qué quedó?» o al cerrar).
 
 ## Cómo trabajar (prioridad)
 1. **REGLA DE ORO flexible (80/20):** hacer lo que Juan pide, sin actuar ni hablar de memoria, siempre revisar documentos relacionados para saber si hay algo armado dentro del repo, y sin sumar ni quitar (ej.: no agregar botones, estados ni fichas que no pidió). Apartarse solo si el pedido es técnicamente incorrecto, mucho más difícil de lo que parece o gastaría muchos tokens sin sentido; en ese caso, avisar en 1 línea qué se cambia y por qué, y hacer la versión más simple que resuelva.

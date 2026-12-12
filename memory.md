@@ -1,6 +1,6 @@
 # memory.md — noticiero de la empresa (máx. 40 líneas)
 Claude lo lee ante «¿qué quedó pendiente?». Solo muestra qué hay para hacer: sin categorías ni fechas límite (Juan trabaja en sprints abiertos). Al cerrar: se borra lo hecho, se unifica lo parecido, se saca lo viejo aunque no esté terminado (queda en su `ESTADO.md`), y la novedad es de 1-2 líneas. Actualizado: **2026-12-12**
-**Foco (Juan):** lograr vender «ALGO»; todo lo demás está en pausa hasta la primera venta. Las reglas de trabajo viven solo en `CLAUDE.md`.
+**Foco (Juan):** vender «ALGO»; **ya se vendieron 2 membresías (dato de Juan, 12/12)**; lo demás sigue en pausa hasta que Juan diga otra cosa. Las reglas de trabajo viven solo en `CLAUDE.md`.
 
 ## Lo que avanza (sirve a la primera venta)
 - [EDITOR_IA] **YouTube «Chacarera trunca»:** probar en DaVinci las animaciones solas y los shorts, renderizar y publicar (video, shorts, flyers, carruseles); confirmar los acordes Mi, Si7 y Fa♯7 → `MARKETING/EDITOR_IA/docs/FLUJO_YOUTUBE_COMPLETO.md`.
@@ -36,6 +36,7 @@ Claude lo lee ante «¿qué quedó pendiente?». Solo muestra qué hay para hace
 - [ORDEN] Achicar los `CLAUDE.md` de más de 15 KB (hay 8) → `DIRECCION/PLAN_ORDEN_Y_FLUJO_2026-11-16.md`.
 
 ## Novedades (la más nueva arriba; 1-2 líneas)
+- **12/12 · Ya se vendieron 2 membresías** (primeras ventas; antes no figuraba en ningún lado). Falta anotar cuándo y de qué oferta (3 meses / 1 año) si Juan lo quiere.
 - **12/12 · Contexto en GitHub:** los `.md` sin datos sensibles y la memoria de Claude se copian a `Jnguitarra_contexto` (público) con `DIRECCION/actualizar_contexto_github.sh`; se dice «vamos a actualizar el contexto de github». Se limpió esta lista (mails, calendario y semana vieja).
 - **11/12 · rasgueo_ (prototipo, sin publicar):** chacarera y zamba Nivel 1 en 8 capas con guitarra, brazo, bombo y cometa, cifrado de 4 compases, canciones con la hoja de Machete y conteo 1-2-3; anda en PC lenta.
 - **10/12 · Batería completa de «Chacarera trunca»:** video con animaciones, texto de YouTube, portadas, flyers, carruseles, 3 shorts y reels; el flujo quedó anotado para los próximos videos.

@@ -14,7 +14,7 @@
 - [El árbol es cómo trabaja Claude](feedback-arbol-como-forma-de-trabajo.md) — ante una temática, partir del árbol de fichas (se apoya en, 4 pilares, huecos), no buscar suelto; no es solo visor
 - [REGLA DE ORO: hacer solo lo pedido](feedback-hacer-solo-lo-pedido.md) — exactamente lo que Juan pide; si conviene sumar o sacar, avisar y preguntar antes (13/11/2026)
 - [Plan de 90 días de la membresía](proyecto-plan-90-dias-membresia.md) — manda el contenido semanal; el libro se vende aparte; CTA MAGIA con Sí/No; Instagram+Facebook siempre juntos (16/11/2026)
-- [Foco único: primera venta](proyecto-foco-primera-venta.md) — todo en pausa hasta vender algo; hosting Hobby no comercial; Meta de cero (13/11/2026)
+- [Foco único: primera venta](proyecto-foco-primera-venta.md) — YA HAY 2 MEMBRESÍAS VENDIDAS (12/12/2026); lo demás en pausa hasta nuevo aviso; hosting Hobby no comercial
 - [TRABAJO, reels y libro](feedback-trabajo-reels-libro.md) — 2-3 reels por video largo (no 10), vivo a YouTube solo si es gratis, Gemini histórico, el libro se guarda en todos lados (16/11/2026)
 - [EDITOR_IA es la app madre](proyecto-editor-ia-app-madre.md) — ciclo Guion→…→Métricas→Guion, un solo calendario, Métricas MVP; Luisina/GA/mudar METRICAS pendientes (16/11/2026)
 - [TABLATURA, editor de tablatura](proyecto-tablatura-editor.md) — APPS/TABLATURA: estética de sus apps, todo en español, PNG transparente; faltan cifrado, ritmo arriba, ancho de compases (18/11/2026)

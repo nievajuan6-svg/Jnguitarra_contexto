@@ -17,6 +17,7 @@ Juan entrega el video ya cortado en DaVinci (`.fcpxmld` + `.drt`). **Los cortes 
 | 8 | 3 reels **nuevos** para Instagram (se graban aparte, no salen del video), cargados en Guion | `guion/reels-instagram-<fecha>/` | `reels-instagram-2026-12/armar.py` |
 
 ## Gráficos: lo que Juan aprobó y corrigió
+- **Acordes = DIAGRAMAS editables del editor de Videos, no Remotion ni PNG (Juan, 12/12/2026).** Cada vez que habla de acordes va un diagrama (clip del modo Diagramas) con los acordes estimativos, y debajo del cifrado si está en pantalla. Cómo y con qué herramienta: `edicion/CLAUDE.md` § «Reglas de Juan para el editor de Videos».
 - Solo lo que muestra algo que se está enseñando (regla del `CLAUDE.md` raíz).
 - **Mientras toca, diagrama quieto.** Las flechas animadas al pulso no quedan sincronizadas.
 - El golpe/chasquido se dibuja con una **X**, no con flecha. Una sola barra entre compases.

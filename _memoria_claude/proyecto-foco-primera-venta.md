@@ -14,3 +14,5 @@ Desde el 13/11/2026 el único objetivo es **vender «algo»**. Todos los proyect
 
 **Why:** Juan reconoce su foco disperso; quiere entender cómo funciona internet y poder hacer reels; ya logró bastante en poco tiempo, pero no vendió todavía.
 **How to apply:** no proponer ni construir nada fuera de ese foco sin preguntar; ver [[feedback-hacer-solo-lo-pedido]]. Estado diario: `memory.md` de la raíz.
+
+**Actualización 12/12/2026 (dato de Juan):** ya se vendieron 2 membresías. La «primera venta» está lograda; el resto sigue en pausa hasta que Juan diga otra cosa. **Why:** no figuraba en ningún documento. **How to apply:** no hablar de «hasta la primera venta» como algo pendiente; el siguiente objetivo lo define Juan.
