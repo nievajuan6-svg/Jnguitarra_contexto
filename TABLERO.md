@@ -22,6 +22,9 @@ semana: 2026-12-07
 - Atención · Clases 1 a 1: ficha y material antes; resumen y tarea después <!--sem-04dc0e7-->
 
 ## Pendiente
+- Taller de verano (27 y 28/12): abrir la cohorte, pegar el link de Tiendup, cargar los días de acceso y las 2 clases, hacer una compra de prueba y subir los cambios a la web.
+- Flyer del taller: confirmar precio, bajada, si se regalan 3 meses de membresía y el link.
+- Mail «Acceso a tu curso»: dice «paso a paso», una de tus frases prohibidas; decidir cómo lo cambiamos.
 - Rasgueos (app nueva): probarla en tu celular, escuchar el sonido, revisar las posiciones de los acordes y pasar el nivel 2 de chacarera y zamba.
 - Curso REPERTORIO (esta semana): grabar las 3 canciones del libro y arreglar una con las herramientas. Palabras JANGADERO y LA FLOR AZUL; Jangadero queda como canción base gratis.
 - Lanzamiento de diciembre: las palabras ya están (LIBRO, MEMBRESIA, JANGADERO). Falta ajustar el calendario de publicaciones y aprobar los textos.
